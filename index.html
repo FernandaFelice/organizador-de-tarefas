@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TaskFlow Pro</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>🚀 TaskFlow Pro</h1>
+        <p>Organize suas tarefas de forma inteligente</p>
+    </header>
+
+    <section class="dashboard">
+
+        <div class="card">
+            <h3>Total</h3>
+            <span id="totalTasks">0</span>
+        </div>
+
+        <div class="card">
+            <h3>Concluídas</h3>
+            <span id="completedTasks">0</span>
+        </div>
+
+        <div class="card">
+            <h3>Pendentes</h3>
+            <span id="pendingTasks">0</span>
+        </div>
+
+    </section>
+
+    <section class="form">
+
+        <input
+            type="text"
+            id="taskInput"
+            placeholder="Digite uma tarefa..."
+        >
+
+        <select id="category">
+            <option>Estudos</option>
+            <option>Trabalho</option>
+            <option>Pessoal</option>
+        </select>
+
+        <select id="priority">
+            <option value="alta">Alta</option>
+            <option value="media">Média</option>
+            <option value="baixa">Baixa</option>
+        </select>
+
+        <button id="addBtn">
+            Adicionar
+        </button>
+
+    </section>
+
+    <input
+        type="text"
+        id="search"
+        placeholder="🔍 Pesquisar tarefa..."
+    >
+
+    <section id="taskList"></section>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
